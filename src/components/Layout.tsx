@@ -20,12 +20,12 @@ export default function Layout({ children }: { children: React.ReactNode }) {
     <div className="min-h-screen bg-parchment flex">
       {/* Desktop sidebar */}
       <aside className="hidden md:flex flex-col w-56 fixed top-0 left-0 h-full bg-espresso shadow-lg z-30">
-        <div className="px-6 py-6 border-b border-kopi-dark">
-          <div className="flex items-center gap-2">
+        <div className="px-6 py-5 border-b border-kopi-dark">
+          <div className="flex items-center gap-3">
             <span className="text-3xl">☕</span>
             <div>
-              <p className="font-display font-bold text-cream text-sm leading-tight">TRMG</p>
-              <p className="text-amber text-xs font-medium">Coffee Bot</p>
+              <p className="font-display font-bold text-cream text-base leading-tight">TRMG Coffee Bot</p>
+              <p className="text-amber/70 text-[10px] font-medium mt-0.5">Coded using Claude ✦</p>
             </div>
           </div>
         </div>
@@ -50,6 +50,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         </nav>
         <div className="px-6 py-4 border-t border-kopi-dark">
           <p className="text-cream/30 text-xs">TRMG © 2025</p>
+          <p className="text-cream/20 text-[10px] mt-0.5">Coded using Claude ✦</p>
         </div>
       </aside>
 
@@ -68,10 +69,11 @@ export default function Layout({ children }: { children: React.ReactNode }) {
 
           {/* Mobile header */}
           <div className="md:hidden flex items-center justify-between mb-4">
-            <div className="flex items-center gap-2">
+            <div className="flex items-center gap-2.5">
               <span className="text-2xl">☕</span>
               <div>
                 <p className="font-display font-bold text-espresso text-sm leading-tight">TRMG Coffee Bot</p>
+                <p className="text-espresso/40 text-[10px] font-medium">Coded using Claude ✦</p>
               </div>
             </div>
             <span className="text-xs font-semibold text-kopi bg-cream px-3 py-1 rounded-full">
